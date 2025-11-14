@@ -1,0 +1,121 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+}
+
+h1, h2 {
+    color: #333;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+.controls {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+
+.data-controls {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 15px;
+    align-items: center;
+    padding: 20px;
+    background-color: #e9f5ff;
+    border: 1px solid #cce0ff;
+}
+
+.data-controls label {
+    font-weight: bold;
+    color: #004085;
+}
+
+.data-controls input[type="text"],
+.data-controls input[type="date"] {
+    padding: 8px;
+    border: 1px solid #a2c4e8;
+    border-radius: 4px;
+    flex-grow: 1;
+    min-width: 150px;
+}
+
+
+#fetch-stations {
+    padding: 10px 20px;
+    background-color: #28a745; 
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-right: 10px;
+    margin-bottom: 5px;
+}
+
+
+#fetch-datasets {
+    padding: 10px 20px;
+    background-color: #007bff; 
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#fetch-data {
+    padding: 10px 20px;
+    background-color: #dc3545; 
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+#fetch-data:hover {
+    background-color: #c82333;
+}
+
+#stations-table, #datasets-table, #climate-data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+#stations-table th, #stations-table td, 
+#datasets-table th, #datasets-table td,
+#climate-data-table th, #climate-data-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+#stations-table th, #datasets-table th, #climate-data-table th {
+    background-color: #343a40; 
+    color: white;
+    font-weight: bold;
+}
+
+#stations-table tr:nth-child(even), 
+#datasets-table tr:nth-child(even),
+#climate-data-table tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+#result-area p {
+    padding: 10px;
+    background-color: #fff3cd;
+    border: 1px solid #ffeeba;
+    border-radius: 4px;
+    color: #856404;
+}

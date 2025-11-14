@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOAA Climate Stations</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <h1>NOAA Stacje Klimatyczne</h1>
+    
+    <div class="controls">
+        <button id="fetch-stations">Pobierz 25 dostępnych stacji (Com3_2.1)</button>
+        <button id="fetch-datasets">Pobierz dostępne zestawy danych (Com3_2.2)</button>
+    </div>
+
+    <hr>
+
+    <h2>Pobieranie Danych Klimatycznych (Com3_2.3)</h2>
+    <div class="controls data-controls">
+        <label for="station-id">ID Stacji (np. GHCND:USW00094728):</label>
+        <input type="text" id="station-id" value="GHCND:USW00094728" placeholder="Wstaw ID z tabeli powyżej">
+
+        <label for="start-date">Data (YYYY-MM-DD):</label>
+        <input type="date" id="start-date" value="2010-05-01"> 
+        
+        <button id="fetch-data">Pobierz dane pogodowe</button>
+    </div>
+
+
+    <div id="result-area">
+        <p>Kliknij przyciski powyżej, aby zobaczyć dostępne dane i stacje.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
